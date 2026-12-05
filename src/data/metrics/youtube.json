@@ -1,7 +1,7 @@
 {
   "videoId": "uTrRuWajO68",
   "source": "YouTube Data API v3",
-  "updatedAt": "2026-12-05T09:30:26+07:00",
+  "updatedAt": "2026-12-05T09:35:15+07:00",
   "history": [
     {
       "recordedAt": "2026-11-25T22:44:18+07:00",
@@ -1898,6 +1898,10 @@
     {
       "recordedAt": "2026-12-05T09:30:26+07:00",
       "value": 247264
+    },
+    {
+      "recordedAt": "2026-12-05T09:35:15+07:00",
+      "value": 247276
     }
   ]
 }
